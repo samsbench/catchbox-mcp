@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.samsbench/catchbox-mcp",
+  "title": "CatchBox Webhook & HMAC Testbench MCP",
+  "description": "Zero-signup remote webhook capture, mock API & Stripe/GitHub/Svix HMAC-SHA256 testbench MCP.",
+  "repository": {
+    "url": "https://github.com/samsbench/catchbox-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://catchbox.samsbench.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional CatchBox Pro Bearer key from https://catchbox.samsbench.com/welcome for persistent URLs, custom mocks & HMAC signing/replay. Omit for free tier (5 captures/day).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
